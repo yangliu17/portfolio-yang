@@ -22,7 +22,7 @@ const About = () => {
             of version control systems.
           </p>
 
-          <a download="" href={Resume} className="button button-flex">
+          <a download="" href={Resume} className="button button--flex">
             Download Resume
             <svg
               class="button__icon"

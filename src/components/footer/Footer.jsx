@@ -29,7 +29,7 @@ const Footer = () => {
 
         <div className="footer__social">
           <a
-            href="https://www.instagram.com/liuyykyrian/"
+            href="https://www.instagram.com/yangliu17sep/"
             className="footer__social-link"
             target="_blank"
           >
@@ -45,7 +45,7 @@ const Footer = () => {
           </a>
 
           <a
-            href="https://github.com/Liuliu-09-17?tab=repositories"
+            href="https://github.com/yangliu17"
             className="footer__social-link"
             target="_blank"
           >
